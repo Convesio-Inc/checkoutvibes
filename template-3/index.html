@@ -7,11 +7,24 @@
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <div class="site-brand">CheckoutVibes Dark Checkout</div>
+      <nav class="site-nav" aria-label="Helpful links">
+        <a href="#">Support</a>
+        <a href="#">Order Tracking</a>
+        <a href="#">Refund Policy</a>
+      </nav>
+    </div>
+  </header>
   <div class="wrap">
     <div class="layout">
       <main class="card">
         <h1>Checkout</h1>
         <p class="sub">Simple dark mode checkout demo.</p>
+        <section class="hero-shot" aria-label="Product spotlight">
+          <img src="https://placehold.co/920x220/1d2230/c9d6f4?text=Premium+Wellness+Bundle" alt="Premium wellness bundle promotional image" />
+        </section>
 
         <section>
           <h2>Customer Information</h2>
@@ -62,19 +75,58 @@
             </div>
           </div>
         </section>
+
+        <section class="section">
+          <h2>Recommended Add-On Offers</h2>
+          <div class="offers">
+            <article class="offer-card">
+              <img class="offer-photo" src="https://placehold.co/360x170/1f2638/e8f2ff?text=Daily+Probiotic" alt="Daily Probiotic offer demo photo" />
+              <div class="offer-copy">
+                <strong>Daily Probiotic</strong>
+                <p>Improve gut and immune support. Add now for only $12.95.</p>
+                <button class="offer-btn" type="button">Add Probiotic</button>
+              </div>
+            </article>
+            <article class="offer-card">
+              <img class="offer-photo" src="https://placehold.co/360x170/2a2238/f4e8ff?text=Sleep+Support+Blend" alt="Sleep support blend offer demo photo" />
+              <div class="offer-copy">
+                <strong>Sleep Support Blend</strong>
+                <p>Evening recovery formula for just $14.95 while checking out.</p>
+                <button class="offer-btn" type="button">Add Sleep Support</button>
+              </div>
+            </article>
+          </div>
+        </section>
       </main>
 
       <aside class="card summary">
         <h2>Order Summary</h2>
+        <div class="deal">
+          <div class="sum-row"><span>Normally</span><span class="strike">$109.00</span></div>
+          <div class="sum-row"><span>Today's Price</span><strong>$49.00</strong></div>
+          <div class="sum-row"><span>Coupon</span><span class="save">SAVE60</span></div>
+        </div>
         <img class="product-photo" src="https://placehold.co/520x220/1d2230/c8d6ff?text=Vitamin+Essentials+Pack" alt="Vitamin Essentials Pack demo product photo" />
         <div class="sum-row"><span>Vitamin Essentials Pack</span><strong>$49.00</strong></div>
         <div class="sum-row"><span>Shipping</span><strong>$7.95</strong></div>
         <div class="sum-row"><span>Tax</span><strong>$0.00</strong></div>
         <div class="sum-row sum-total"><span>Total</span><span>$56.95</span></div>
+        <div class="upsell">Limited Offer: Add Vitamin C + Zinc for only $9.95 today.</div>
         <button class="btn" type="button">Pay Now</button>
         <p class="terms">By clicking Pay Now, you agree to the Terms of Sale.</p>
+        <div class="trust-logos" aria-label="Security and payment logos">
+          <img src="https://placehold.co/90x34/1c2232/c4d1ef?text=VISA" alt="Visa logo placeholder" />
+          <img src="https://placehold.co/90x34/1c2232/c4d1ef?text=MC" alt="Mastercard logo placeholder" />
+          <img src="https://placehold.co/90x34/1c2232/c4d1ef?text=SSL" alt="SSL logo placeholder" />
+        </div>
       </aside>
     </div>
   </div>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <span>Copyright 2026 CheckoutVibes. All rights reserved.</span>
+      <span>Payments are encrypted and processed securely.</span>
+    </div>
+  </footer>
 </body>
 </html>
