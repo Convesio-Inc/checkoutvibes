@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Checkout Template 2 - BioVerve Style</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="brand">BioVerve Vitamins</div>
+      <h1>Premium Holistic Supplements</h1>
+      <p>Final step to receive your discounted vitamin bundle.</p>
+    </section>
+
+    <div class="layout">
+      <main class="panel">
+        <h2>Complete Your Order</h2>
+        <p class="panel-sub">Simple one-page checkout with secure payment.</p>
+
+        <section>
+          <h3>Customer Information</h3>
+          <div class="grid">
+            <div class="field full">
+              <label for="email">Email Address *</label>
+              <input id="email" type="email" placeholder="you@example.com" />
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h3>Shipping Information</h3>
+          <div class="grid">
+            <div class="field">
+              <label for="first">First Name *</label>
+              <input id="first" type="text" placeholder="Jane" />
+            </div>
+            <div class="field">
+              <label for="last">Last Name *</label>
+              <input id="last" type="text" placeholder="Doe" />
+            </div>
+            <div class="field full">
+              <label for="address">Street Address *</label>
+              <input id="address" type="text" placeholder="123 Main St" />
+            </div>
+            <div class="field">
+              <label for="city">City *</label>
+              <input id="city" type="text" placeholder="Austin" />
+            </div>
+            <div class="field">
+              <label for="state">State *</label>
+              <input id="state" type="text" placeholder="Texas" />
+            </div>
+            <div class="field">
+              <label for="zip">Zip Code *</label>
+              <input id="zip" type="text" placeholder="73301" />
+            </div>
+            <div class="field">
+              <label for="country">Country *</label>
+              <select id="country">
+                <option>United States</option>
+                <option>Canada</option>
+                <option>United Kingdom</option>
+                <option>Australia</option>
+              </select>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h3>Payment Information</h3>
+          <div class="grid">
+            <div class="field full">
+              <label for="card">Card Number *</label>
+              <input id="card" type="text" placeholder="1234 5678 9012 3456" />
+            </div>
+            <div class="field">
+              <label for="exp">Expiration Date *</label>
+              <input id="exp" type="text" placeholder="MM / YY" />
+            </div>
+            <div class="field">
+              <label for="cvv">Security Code *</label>
+              <input id="cvv" type="text" placeholder="CVV" />
+            </div>
+            <div class="field full">
+              <label for="holder">Cardholder Name *</label>
+              <input id="holder" type="text" placeholder="Name on card" />
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <aside class="summary">
+        <div class="deal">
+          <div class="offer-row"><span>Normally</span><span class="strike">$159.00</span></div>
+          <div class="offer-row"><span>Today's Price</span><strong>$79.00</strong></div>
+          <div class="offer-row"><span>Coupon</span><span class="save">SAVE50</span></div>
+        </div>
+
+        <div class="mini-title">Included Products</div>
+        <div class="product-list">
+          <div class="product-item">
+            <img class="product-thumb" src="https://placehold.co/72x72/f3f7ef/4b6b4f?text=D3" alt="Vitamin D3 and K2 demo bottle photo" />
+            <span>Vitamin D3 + K2 (60 caps)</span>
+            <strong>$29.00</strong>
+          </div>
+          <div class="product-item">
+            <img class="product-thumb" src="https://placehold.co/72x72/f3f7ef/4b6b4f?text=Mg" alt="Magnesium Glycinate demo bottle photo" />
+            <span>Magnesium Glycinate (120 caps)</span>
+            <strong>$27.00</strong>
+          </div>
+          <div class="product-item">
+            <img class="product-thumb" src="https://placehold.co/72x72/f3f7ef/4b6b4f?text=O3" alt="Omega 3 fish oil demo bottle photo" />
+            <span>Omega-3 Fish Oil (90 softgels)</span>
+            <strong>$23.00</strong>
+          </div>
+        </div>
+
+        <div class="upsell">
+          <strong>Special Offer:</strong> Add Probiotic Complex (30-day supply) for only $14.95
+        </div>
+
+        <div class="offer-ad">
+          <img class="offer-ad-photo" src="https://placehold.co/600x240/eaf4e3/446148?text=Immunity+Bundle+Offer" alt="Immunity bundle limited offer advert" />
+          <div class="offer-ad-copy">
+            <strong>Limited Time Advert: Immunity Bundle</strong>
+            <p>Add Vitamin C + Zinc + Elderberry for just $19.95 (normally $39.95).</p>
+            <button type="button" class="offer-ad-btn">Add Offer</button>
+          </div>
+        </div>
+
+        <div class="offer-ad offer-ad-alt">
+          <img class="offer-ad-photo" src="https://placehold.co/600x240/efe9ff/5f4a9a?text=Sleep+Support+Offer" alt="Sleep support bundle limited offer advert" />
+          <div class="offer-ad-copy">
+            <strong>Evening Recovery Advert: Sleep Support Bundle</strong>
+            <p>Add Magnesium Night + L-Theanine for only $16.95 (normally $34.95).</p>
+            <button type="button" class="offer-ad-btn offer-ad-btn-alt">Add Sleep Offer</button>
+          </div>
+        </div>
+
+        <div class="mini-title">Cart Summary</div>
+        <div class="sum-row"><span>BioVerve Vitamin Starter Pack</span><strong>$79.00</strong></div>
+        <div class="sum-row"><span>Tax</span><strong>$0.00</strong></div>
+        <div class="sum-row"><span>Priority Shipping</span><strong>$9.95</strong></div>
+        <div class="sum-row"><span>Bonus Discount</span><strong class="save">-$10.00</strong></div>
+        <div class="sum-row sum-total"><span>Total</span><span>$78.95</span></div>
+
+        <button class="cta" type="button">Pay Now</button>
+        <p class="terms">By clicking Pay Now below, I agree to the Terms of Sale.</p>
+        <div class="promise">Backed by a 60-day money-back guarantee and encrypted checkout.</div>
+      </aside>
+    </div>
+  </div>
+</body>
+</html>

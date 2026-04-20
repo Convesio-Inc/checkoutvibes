@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Checkout Template 4 - Mobile First</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="checkout-layout">
+      <main>
+        <section class="section-card">
+          <div class="hero">
+            <img class="hero-photo" src="https://placehold.co/180x180/e6fbf9/0f6765?text=Vitamins" alt="Vitamin bundle demo photo" />
+            <div>
+              <h1>Vitamin Starter Bundle</h1>
+              <p class="sub">Simple mobile-first checkout for fast completion.</p>
+              <div class="chips">
+                <span class="chip">Free shipping over $50</span>
+                <span class="chip">60-day guarantee</span>
+                <span class="chip">Encrypted checkout</span>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h2>Customer Information</h2>
+            <div class="grid">
+              <div>
+                <label for="email">Email Address</label>
+                <input id="email" type="email" placeholder="you@example.com" />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-card">
+          <h2>Shipping Information</h2>
+          <div class="grid">
+            <div>
+              <label for="name">Full Name</label>
+              <input id="name" type="text" placeholder="Jane Doe" />
+            </div>
+            <div>
+              <label for="street">Street Address</label>
+              <input id="street" type="text" placeholder="123 Main St" />
+            </div>
+            <div class="split">
+              <div>
+                <label for="city">City</label>
+                <input id="city" type="text" placeholder="Austin" />
+              </div>
+              <div>
+                <label for="zip">Zip Code</label>
+                <input id="zip" type="text" placeholder="73301" />
+              </div>
+            </div>
+            <div>
+              <label for="country">Country</label>
+              <select id="country">
+                <option>United States</option>
+                <option>Canada</option>
+                <option>United Kingdom</option>
+                <option>Australia</option>
+              </select>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-card">
+          <h2>Payment Information</h2>
+          <div class="grid">
+            <div>
+              <label for="card">Card Number</label>
+              <input id="card" type="text" placeholder="1234 5678 9012 3456" />
+            </div>
+            <div class="split">
+              <div>
+                <label for="exp">Expiration Date</label>
+                <input id="exp" type="text" placeholder="MM / YY" />
+              </div>
+              <div>
+                <label for="cvv">CVV</label>
+                <input id="cvv" type="text" placeholder="CVV" />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-card">
+          <h2>Recommended Add-On Offers</h2>
+          <div class="left-offers">
+            <article class="left-offer-card">
+              <img class="left-offer-photo" src="https://placehold.co/320x140/e6fbf9/0f6765?text=Daily+Probiotic" alt="Daily Probiotic offer demo photo" />
+              <div>
+                <strong>Daily Probiotic</strong>
+                <p>Improve gut and immune support. Add for only $12.95 today.</p>
+                <button type="button" class="left-offer-btn">Add Probiotic</button>
+              </div>
+            </article>
+
+            <article class="left-offer-card">
+              <img class="left-offer-photo" src="https://placehold.co/320x140/e8f0ff/375a8a?text=B-Complex+Energy" alt="B Complex offer demo photo" />
+              <div>
+                <strong>B-Complex Energy</strong>
+                <p>Support metabolism and energy. Today only: $11.95 (save 30%).</p>
+                <button type="button" class="left-offer-btn">Add B-Complex</button>
+              </div>
+            </article>
+
+            <article class="left-offer-card">
+              <img class="left-offer-photo" src="https://placehold.co/320x140/fff2e6/8a5a37?text=Collagen+Beauty" alt="Collagen offer demo photo" />
+              <div>
+                <strong>Collagen Beauty Blend</strong>
+                <p>Hair, skin, and nails formula for $14.95 while checking out.</p>
+                <button type="button" class="left-offer-btn">Add Collagen</button>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <aside class="section-card sidebar-card">
+        <h2>Order Summary</h2>
+        <div class="summary-line"><span>Vitamin Starter Bundle</span><strong>$59.00</strong></div>
+        <div class="summary-line"><span>Shipping</span><strong>$0.00</strong></div>
+        <div class="summary-line"><span>Coupon (MOBILE10)</span><strong>-$10.00</strong></div>
+        <div class="summary-line summary-total"><span>Total</span><span>$49.00</span></div>
+        <div class="offer">
+          Mobile-Only Offer: Add Daily Probiotic for $12.95 (save 35%).
+        </div>
+        <button type="button" class="side-pay-btn">Complete Checkout</button>
+      </aside>
+    </div>
+
+  <div class="sticky-pay">
+    <div class="sticky-inner">
+      <div class="pay-text">Total due now: <strong>$49.00</strong></div>
+      <button type="button" class="pay-btn">Pay Now</button>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Checkout Template 1 - ClickBank Style</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="top-bar">
+      <span>Secure Checkout</span>
+      <span>All transactions are secure and encrypted</span>
+      <span>Need Help? 1-800-390-6035</span>
+    </div>
+
+    <div class="layout">
+      <main class="panel">
+        <h1>Secure Checkout</h1>
+        <p class="sub">Complete your details below to place your order.</p>
+
+        <section>
+          <h2>Customer Information</h2>
+          <div class="grid">
+            <div class="full">
+              <label for="email">Email Address *</label>
+              <input id="email" type="email" placeholder="you@example.com" />
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Payment Information</h2>
+          <div class="grid">
+            <div class="full">
+              <label for="card">Card Number *</label>
+              <input id="card" type="text" placeholder="1234 5678 9012 3456" />
+            </div>
+            <div>
+              <label for="exp">Expiration Date *</label>
+              <input id="exp" type="text" placeholder="MM / YY" />
+            </div>
+            <div>
+              <label for="cvv">Security Code *</label>
+              <input id="cvv" type="text" placeholder="CVV" />
+            </div>
+            <div class="full">
+              <label for="holder">Cardholder Name *</label>
+              <input id="holder" type="text" placeholder="Name on card" />
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Shipping Information</h2>
+          <div class="grid">
+            <div>
+              <label for="country">Country *</label>
+              <select id="country">
+                <option>United States</option>
+                <option>United Kingdom</option>
+                <option>Canada</option>
+                <option>Australia</option>
+              </select>
+            </div>
+            <div class="full">
+              <label for="fullname">Full Name *</label>
+              <input id="fullname" type="text" placeholder="Jane Doe" />
+            </div>
+            <div class="full">
+              <label for="address">Street Address *</label>
+              <input id="address" type="text" placeholder="123 Main St" />
+            </div>
+            <div class="full">
+              <label for="apt">Apt / Suite / Other</label>
+              <input id="apt" type="text" placeholder="Apartment, unit, etc." />
+            </div>
+            <div>
+              <label for="zip">Zip Code *</label>
+              <input id="zip" type="text" placeholder="90210" />
+            </div>
+            <div>
+              <label for="city">City *</label>
+              <input id="city" type="text" placeholder="San Diego" />
+            </div>
+            <div class="full">
+              <label for="state">State *</label>
+              <input id="state" type="text" placeholder="California" />
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <aside class="summary">
+        <h2>Cart Summary</h2>
+        <div class="product">
+          <img class="product-photo" src="https://placehold.co/120x120/e8f1ff/355070?text=JellyBurn" alt="JellyBurn product demo photo" />
+          <div class="product-copy">
+            <strong>JellyBurn - 6 Bottles</strong>
+            <div class="reviews">9.3 Excellent (36,015 reviews)</div>
+          </div>
+        </div>
+        <div class="rows">
+          <div class="row"><span>JellyBurn 6 Bottles</span><strong>$294.00</strong></div>
+          <div class="row"><span>Subtotal</span><strong>$294.00</strong></div>
+          <div class="row"><span>Tax</span><strong>$0.00</strong></div>
+          <div class="row total"><span>Total</span><span>$294.00</span></div>
+        </div>
+        <div class="addon">VIP-DELIVERY: Receive package up to 3x faster for $19.95</div>
+        <button class="btn" type="button">Pay Now</button>
+        <p class="terms">By clicking Pay Now below, I agree to the Terms of Sale.</p>
+        <div class="guarantee">ClickBank allows return or replacement within 60 days from purchase date.</div>
+      </aside>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,119 @@
+:root {
+  --bg: #0f1117;
+  --surface: #171a23;
+  --surface-2: #1d2230;
+  --line: #2c3345;
+  --text: #e8ecf7;
+  --muted: #9da8bf;
+  --accent: #5b8cff;
+  --accent-dark: #4a78e2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+}
+.wrap {
+  max-width: 980px;
+  margin: 26px auto 40px;
+  padding: 0 16px;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 16px;
+  align-items: start;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 18px;
+}
+h1 {
+  margin: 0 0 8px;
+  font-size: 26px;
+}
+.sub {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.section {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.section h2 {
+  margin: 0 0 10px;
+  font-size: 17px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.full { grid-column: 1 / -1; }
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 700;
+}
+input, select {
+  width: 100%;
+  border: 1px solid #3a4359;
+  background: var(--surface-2);
+  color: var(--text);
+  border-radius: 8px;
+  padding: 11px 12px;
+  font-size: 14px;
+}
+.summary h2 {
+  margin: 0 0 12px;
+  font-size: 21px;
+}
+.product-photo {
+  width: 100%;
+  border: 1px solid #36405a;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  object-fit: cover;
+}
+.sum-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 7px 0;
+  font-size: 15px;
+}
+.sum-total {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  font-size: 18px;
+  font-weight: 700;
+}
+.btn {
+  width: 100%;
+  border: 0;
+  border-radius: 9px;
+  margin-top: 12px;
+  padding: 13px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  background: var(--accent);
+  cursor: pointer;
+}
+.btn:hover { background: var(--accent-dark); }
+.terms {
+  margin-top: 9px;
+  color: var(--muted);
+  font-size: 12px;
+}
+@media (max-width: 860px) {
+  .layout { grid-template-columns: 1fr; }
+  .grid { grid-template-columns: 1fr; }
+}
