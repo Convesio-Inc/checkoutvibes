@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Checkout Template 1 - ClickBank Style</title>
+  <title>Checkout Template 1 - Checkout</title>
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
@@ -11,9 +11,9 @@
     <div class="site-header-inner">
       <div class="site-brand">CheckoutVibes Secure</div>
       <nav class="site-nav" aria-label="Helpful links">
-        <a href="#">Support</a>
-        <a href="#">Order Tracking</a>
-        <a href="#">Returns</a>
+        <a href="./product.html">Product</a>
+        <a href="./checkout.html">Checkout</a>
+        <a href="./completed.html">Order Complete</a>
       </nav>
     </div>
   </header>
@@ -110,11 +110,34 @@
 
       <aside class="summary">
         <h2>Cart Summary</h2>
+        <div class="countdown-banner in-summary" aria-live="polite">
+          <strong>Offer reserved for:</strong>
+          <span id="countdown-timer">05:00</span>
+          <span>Complete checkout now to keep your bonus.</span>
+        </div>
+        <div class="deal">
+          <div class="offer-row"><span>Normally</span><span class="strike">$358.00</span></div>
+          <div class="offer-row"><span>Today's Price</span><strong>$294.00</strong></div>
+          <div class="offer-row"><span>Coupon</span><span class="save">SAVE64</span></div>
+        </div>
         <div class="product">
           <img class="product-photo" src="https://placehold.co/120x120/e8f1ff/355070?text=JellyBurn" alt="JellyBurn product demo photo" />
           <div class="product-copy">
             <strong>JellyBurn - 6 Bottles</strong>
             <div class="reviews">9.3 Excellent (36,015 reviews)</div>
+          </div>
+        </div>
+        <div class="mini-title">Included Products</div>
+        <div class="product-list">
+          <div class="product-item">
+            <img class="product-thumb" src="https://placehold.co/72x72/f3f7ef/4b6b4f?text=JB" alt="JellyBurn bottle image placeholder" />
+            <span>JellyBurn Bottle x6</span>
+            <strong>$294.00</strong>
+          </div>
+          <div class="product-item">
+            <img class="product-thumb" src="https://placehold.co/72x72/f3f7ef/4b6b4f?text=Guide" alt="Metabolism guide image placeholder" />
+            <span>Metabolism Guide</span>
+            <strong>FREE</strong>
           </div>
         </div>
         <div class="rows">
@@ -124,7 +147,7 @@
           <div class="row total"><span>Total</span><span>$294.00</span></div>
         </div>
         <div class="addon">VIP-DELIVERY: Receive package up to 3x faster for $19.95</div>
-        <button class="btn" type="button">Pay Now</button>
+        <button class="btn pulse" type="button">Pay Now</button>
         <p class="terms">By clicking Pay Now below, I agree to the Terms of Sale.</p>
         <div class="trust-logos" aria-label="Accepted payment and security providers">
           <img src="https://placehold.co/90x34/f6f9f7/355070?text=VISA" alt="Visa logo placeholder" />
@@ -141,5 +164,25 @@
       <span>Secure checkout protected by 256-bit encryption.</span>
     </div>
   </footer>
+  <script>
+    (function () {
+      var endTime = Date.now() + (5 * 60 * 1000);
+      var timerNode = document.getElementById("countdown-timer");
+      if (!timerNode) {
+        return;
+      }
+      function tick() {
+        var remaining = Math.max(0, endTime - Date.now());
+        var minutes = Math.floor(remaining / 60000);
+        var seconds = Math.floor((remaining % 60000) / 1000);
+        timerNode.textContent = String(minutes).padStart(2, "0") + ":" + String(seconds).padStart(2, "0");
+        if (remaining <= 0) {
+          clearInterval(timerInterval);
+        }
+      }
+      tick();
+      var timerInterval = setInterval(tick, 1000);
+    })();
+  </script>
 </body>
 </html>
